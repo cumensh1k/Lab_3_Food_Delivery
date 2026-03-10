@@ -90,7 +90,7 @@ dotnet test
 
 ## Для красоты
 
-![lab3_tests](images/lab3_tests.jpg)
+![lab3_tests](Images/lab3_tests.jpg)
 
 ## Контакты
 
